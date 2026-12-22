@@ -66,12 +66,12 @@ List commands return one page; use `--param offset=...` and inspect pagination. 
 Secret-like fields and configured credential values are redacted where supported. Ordinary
 resource names, logs and account metadata may still be private: review output before sharing.
 
-[Official documentation and API notes](references/api.md) · [MIT license](LICENSE)
+[Official documentation and API notes](references/api.md) · [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)
 
 ## Provenance
 
 Extracted and maintained from the author's existing local skill implementation, with
 account-specific defaults and private operational notes removed. Documentation, fixtures and
 workflow SVG artwork in this distribution are original. Provider marks are attributed in
-[brand sources](assets/BRAND-SOURCES.md) and excluded from the MIT license. External runtimes and provider services retain
+[brand sources](assets/BRAND-SOURCES.md) and excluded from the MITNC-1.0 (MIT + NO CLAUDE) license. External runtimes and provider services retain
 their own licenses and terms; this repository does not redistribute them.
